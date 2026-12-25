@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TerraQuest helps travelers discover memorable destinations, temples, beaches, and cultural experiences."
+    />
+    <title>TerraQuest | Travel Recommendations</title>
+    <link rel="stylesheet" href="travel_recommendation.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main navigation">
+        <a class="brand" href="travel_recommendation.html">TerraQuest</a>
+        <a
+          class="nav-link"
+          href="travel_recommendation.html"
+          aria-current="page"
+          >Home</a
+        >
+        <a class="nav-link" href="about_us.html">About Us</a>
+        <a class="nav-link" href="contact_us.html">Contact Us</a>
+
+        <div class="search-bar">
+          <label for="searchInput">Search recommendations</label>
+          <input
+            type="search"
+            id="searchInput"
+            name="search"
+            placeholder="Enter keywords"
+          />
+          <button type="button" id="searchButton">Search</button>
+          <button type="button" id="clearButton">Clear</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Travel with intention</p>
+        <h1 id="hero-title">Find your place in the world.</h1>
+        <p class="hero-copy">
+          TerraQuest curates inspiring places for curious travelers. Discover
+          vibrant cities, sacred temples, and extraordinary beaches, then
+          choose the destination that feels right for your next journey.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-action" href="#searchInput">Explore destinations</a>
+          <a class="secondary-action" href="about_us.html">Our story</a>
+        </div>
+      </section>
+
+      <section
+        class="recommendation-results"
+        id="recommendationResults"
+        aria-label="Travel recommendation results"
+        aria-live="polite"
+      ></section>
+    </main>
+
+    <script src="travel_recommendation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Learn about TerraQuest and meet the team behind our travel recommendations."
+    />
+    <title>About Us | TerraQuest</title>
+    <link rel="stylesheet" href="travel_recommendation.css" />
+  </head>
+  <body class="about-page">
+    <header>
+      <nav aria-label="Main navigation">
+        <a class="brand" href="travel_recommendation.html">TerraQuest</a>
+        <a class="nav-link" href="travel_recommendation.html">Home</a>
+        <a class="nav-link" href="about_us.html" aria-current="page">About Us</a>
+        <a class="nav-link" href="contact_us.html">Contact Us</a>
+
+        <div class="search-bar">
+          <label for="searchInput">Search recommendations</label>
+          <input
+            type="search"
+            id="searchInput"
+            name="search"
+            placeholder="Enter keywords"
+          />
+          <button type="button" id="searchButton">Search</button>
+          <button type="button" id="resetButton">Reset</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="about-main">
+      <section class="about-introduction" aria-labelledby="about-title">
+        <p class="eyebrow">About TerraQuest</p>
+        <h1 id="about-title">Travel deeper. Discover better.</h1>
+        <p>
+          TerraQuest is a travel recommendation company built for people who
+          want more than a checklist. We bring together thoughtful destination
+          guidance, cultural context, and local inspiration to help travelers
+          find places that match their interests.
+        </p>
+        <p>
+          From energetic cities and historic temples to secluded beaches, our
+          recommendations are designed to make planning simpler and every
+          journey more meaningful.
+        </p>
+      </section>
+
+      <section class="team-section" aria-labelledby="team-title">
+        <div class="team-heading">
+          <p class="eyebrow">The people behind TerraQuest</p>
+          <h2 id="team-title">Meet our team</h2>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-member">
+            <span class="member-number" aria-hidden="true">01</span>
+            <h3>Maya Chen</h3>
+            <p>Founder &amp; Travel Director</p>
+          </article>
+
+          <article class="team-member">
+            <span class="member-number" aria-hidden="true">02</span>
+            <h3>Lucas Bennett</h3>
+            <p>Destination Research Lead</p>
+          </article>
+
+          <article class="team-member">
+            <span class="member-number" aria-hidden="true">03</span>
+            <h3>Sofia Alvarez</h3>
+            <p>Cultural Experience Curator</p>
+          </article>
+
+          <article class="team-member">
+            <span class="member-number" aria-hidden="true">04</span>
+            <h3>Noah Williams</h3>
+            <p>Digital Product Designer</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="travel_recommendation.js"></script>
+  </body>
+</html>
